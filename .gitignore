@@ -1,0 +1,14 @@
+data/
+*.joblib
+*.pkl
+*.pickle
+*.parquet
+*.sqlite
+*.sqlite3
+*.db
+__pycache__/
+*.py[cod]
+.venv/
+.env
+reports/*.log
+.pytest_cache/

@@ -1,0 +1,237 @@
+{
+  "dataset": "banksim",
+  "selected_model": "lightgbm",
+  "selected_supervised": "lightgbm",
+  "selection_metric": "validation AP",
+  "hybrid_anomaly_weight": 0.1,
+  "hybrid_validation_trials": [
+    {
+      "weight": 0.1,
+      "validation": {
+        "average_precision": 0.9316410963114496,
+        "roc_auc": 0.9983569339770765,
+        "precision": 0.8981900452488688,
+        "recall": 0.8270833333333333,
+        "f1": 0.8611713665943601,
+        "tp": 1191,
+        "fp": 135,
+        "tn": 127245,
+        "fn": 249,
+        "review_rate": 0.010293432696786214
+      }
+    },
+    {
+      "weight": 0.25,
+      "validation": {
+        "average_precision": 0.9278799634214149,
+        "roc_auc": 0.9981127553601646,
+        "precision": 0.8993948562783661,
+        "recall": 0.8256944444444444,
+        "f1": 0.8609703113685735,
+        "tp": 1189,
+        "fp": 133,
+        "tn": 127247,
+        "fn": 251,
+        "review_rate": 0.010262381617761216
+      }
+    },
+    {
+      "weight": 0.5,
+      "validation": {
+        "average_precision": 0.9201875547773174,
+        "roc_auc": 0.9979049453952303,
+        "precision": 0.8805860805860806,
+        "recall": 0.8347222222222223,
+        "f1": 0.8570409982174688,
+        "tp": 1202,
+        "fp": 163,
+        "tn": 127217,
+        "fn": 238,
+        "review_rate": 0.010596180717279925
+      }
+    }
+  ],
+  "models": {
+    "hist_gradient_baseline": {
+      "validation": {
+        "average_precision": 0.9155761927415969,
+        "roc_auc": 0.9982576766150277,
+        "precision": 0.8719285182427401,
+        "recall": 0.8131944444444444,
+        "f1": 0.8415379087315846,
+        "tp": 1171,
+        "fp": 172,
+        "tn": 127208,
+        "fn": 269,
+        "review_rate": 0.010425399782642448
+      },
+      "threshold": 0.9766842231568776,
+      "test": {
+        "average_precision": 0.9187595209464983,
+        "roc_auc": 0.998289763716794,
+        "precision": 0.8959938366718028,
+        "recall": 0.8076388888888889,
+        "f1": 0.8495252008765523,
+        "tp": 1163,
+        "fp": 135,
+        "tn": 131656,
+        "fn": 277,
+        "review_rate": 0.009742477351367174
+      }
+    },
+    "xgboost": {
+      "validation": {
+        "average_precision": 0.9308248707070143,
+        "roc_auc": 0.9985704273957189,
+        "precision": 0.8703703703703703,
+        "recall": 0.8486111111111111,
+        "f1": 0.8593530239099859,
+        "tp": 1222,
+        "fp": 182,
+        "tn": 127198,
+        "fn": 218,
+        "review_rate": 0.010898928737773638
+      },
+      "threshold": 0.9649390578269958,
+      "fit_seconds": 5.340637977999904,
+      "test": {
+        "average_precision": 0.9333359729629506,
+        "roc_auc": 0.9986464443070215,
+        "precision": 0.875629043853343,
+        "recall": 0.8458333333333333,
+        "f1": 0.8604733309784528,
+        "tp": 1218,
+        "fp": 173,
+        "tn": 131618,
+        "fn": 222,
+        "review_rate": 0.010440513093799491
+      }
+    },
+    "lightgbm": {
+      "validation": {
+        "average_precision": 0.9338561745138999,
+        "roc_auc": 0.9986605203590307,
+        "precision": 0.9014404852160728,
+        "recall": 0.8256944444444444,
+        "f1": 0.8619064878579196,
+        "tp": 1189,
+        "fp": 130,
+        "tn": 127250,
+        "fn": 251,
+        "review_rate": 0.01023909330849247
+      },
+      "threshold": 0.9664837350970947,
+      "fit_seconds": 4.2084956700000475,
+      "test": {
+        "average_precision": 0.9307588172642093,
+        "roc_auc": 0.9985295267591195,
+        "precision": 0.9006163328197226,
+        "recall": 0.8118055555555556,
+        "f1": 0.8539079620160701,
+        "tp": 1169,
+        "fp": 129,
+        "tn": 131662,
+        "fn": 271,
+        "review_rate": 0.009742477351367174
+      }
+    },
+    "random_forest": {
+      "validation": {
+        "average_precision": 0.9060242057626128,
+        "roc_auc": 0.9978097659452905,
+        "precision": 0.8361823361823362,
+        "recall": 0.8152777777777778,
+        "f1": 0.8255977496483825,
+        "tp": 1174,
+        "fp": 230,
+        "tn": 127150,
+        "fn": 266,
+        "review_rate": 0.010898928737773638
+      },
+      "threshold": 0.5716513834836227,
+      "fit_seconds": 2.6206135160000485,
+      "test": {
+        "average_precision": 0.9088862782134899,
+        "roc_auc": 0.9973802138529102,
+        "precision": 0.8654135338345864,
+        "recall": 0.7993055555555556,
+        "f1": 0.8310469314079423,
+        "tp": 1151,
+        "fp": 179,
+        "tn": 131612,
+        "fn": 289,
+        "review_rate": 0.009982661692849263
+      }
+    },
+    "isolation_forest": {
+      "validation": {
+        "average_precision": 0.7354217797312349,
+        "roc_auc": 0.9927585903290242,
+        "precision": 0.6851092896174863,
+        "recall": 0.6965277777777777,
+        "f1": 0.690771349862259,
+        "tp": 1003,
+        "fp": 461,
+        "tn": 126919,
+        "fn": 437,
+        "review_rate": 0.01136469492314858
+      },
+      "threshold": 0.9876166666666667,
+      "test": {
+        "average_precision": 0.744816521696937,
+        "roc_auc": 0.9935109641191145,
+        "precision": 0.677977378576181,
+        "recall": 0.7076388888888889,
+        "f1": 0.6924906557934081,
+        "tp": 1019,
+        "fp": 484,
+        "tn": 131307,
+        "fn": 421,
+        "review_rate": 0.011281158288986797
+      }
+    },
+    "hybrid": {
+      "validation": {
+        "average_precision": 0.9316410963114496,
+        "roc_auc": 0.9983569339770765,
+        "precision": 0.8981900452488688,
+        "recall": 0.8270833333333333,
+        "f1": 0.8611713665943601,
+        "tp": 1191,
+        "fp": 135,
+        "tn": 127245,
+        "fn": 249,
+        "review_rate": 0.010293432696786214
+      },
+      "threshold": 0.9669670134283042,
+      "test": {
+        "average_precision": 0.9293683968677627,
+        "roc_auc": 0.9980797194463624,
+        "precision": 0.8939740655987796,
+        "recall": 0.8138888888888889,
+        "f1": 0.8520537986186841,
+        "tp": 1172,
+        "fp": 139,
+        "tn": 131652,
+        "fn": 268,
+        "review_rate": 0.009840052240094273
+      }
+    }
+  },
+  "splits": {
+    "train": {
+      "rows": 332592,
+      "frauds": 4320
+    },
+    "validation": {
+      "rows": 128820,
+      "frauds": 1440
+    },
+    "test": {
+      "rows": 133231,
+      "frauds": 1440
+    }
+  },
+  "test_prevalence": 0.010808295366693938,
+  "note": "Test is retrospective, previously inspected. Scores are not calibrated probabilities; anomaly model fit is label-free but thresholds chosen on labeled validation."
+}

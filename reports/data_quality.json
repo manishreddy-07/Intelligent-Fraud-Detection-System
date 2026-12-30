@@ -1,0 +1,29 @@
+{
+  "raw_rows": 284807,
+  "invalid_rows": 0,
+  "exact_duplicate_rows": 1081,
+  "retained_rows": 283726,
+  "fraud_rows": 473,
+  "fraud_rate": 0.001667101358352777,
+  "source_sha256": "fdaf12730dc1fc426f318b71349f24f5c5fd00aa1152940be7e7509ae3d89d2a",
+  "splits": {
+    "train": {
+      "rows": 170235,
+      "fraud_rows": 342,
+      "min_time": 0.0,
+      "max_time": 120392.0
+    },
+    "validation": {
+      "rows": 56745,
+      "fraud_rows": 57,
+      "min_time": 120393.0,
+      "max_time": 145233.0
+    },
+    "test": {
+      "rows": 56746,
+      "fraud_rows": 74,
+      "min_time": 145234.0,
+      "max_time": 172792.0
+    }
+  }
+}

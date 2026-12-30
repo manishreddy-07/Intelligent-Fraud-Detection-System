@@ -1,0 +1,41 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_DB: fraudlab
+      POSTGRES_USER: fraud_owner
+      POSTGRES_PASSWORD: ${FRAUD_OWNER_PASSWORD:?Set FRAUD_OWNER_PASSWORD}
+    volumes:
+      - fraud_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U fraud_owner -d fraudlab"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+  migrate:
+    build: .
+    command: ["python","-m","backend.migrate"]
+    environment:
+      FRAUD_OWNER_DSN: postgresql://fraud_owner:${FRAUD_OWNER_PASSWORD}@db:5432/fraudlab
+      FRAUD_READER_USER: fraud_reader
+      FRAUD_READER_PASSWORD: ${FRAUD_READER_PASSWORD:?Set FRAUD_READER_PASSWORD}
+    volumes:
+      - ./data/processed:/app/data/processed:ro
+      - ./reports:/app/reports:ro
+    depends_on:
+      db:
+        condition: service_healthy
+  api:
+    build: .
+    environment:
+      FRAUD_READER_DSN: postgresql://fraud_reader:${FRAUD_READER_PASSWORD}@db:5432/fraudlab
+    volumes:
+      - ./data/processed:/app/data/processed:ro
+      - ./reports:/app/reports:ro
+    depends_on:
+      migrate:
+        condition: service_completed_successfully
+    ports:
+      - "127.0.0.1:8000:8000"
+volumes:
+  fraud_db:

@@ -1,0 +1,35 @@
+{
+  "raw_rows": 594643,
+  "invalid_rows": 0,
+  "retained_rows": 594643,
+  "fraud_rows": 7200,
+  "fraud_rate": 0.012108105199254007,
+  "customers": 4112,
+  "merchants": 50,
+  "categories": 15,
+  "days": 180,
+  "ambiguous_duplicate_rows_retained": 0,
+  "sha256": "e37006f76d993bfaec3a02d717b4f0bdc1ebfa5d36449e91fb7c07e225278377",
+  "splits": {
+    "train": {
+      "rows": 332592,
+      "frauds": 4320,
+      "first_day": 0,
+      "last_day": 107
+    },
+    "validation": {
+      "rows": 128820,
+      "frauds": 1440,
+      "first_day": 108,
+      "last_day": 143
+    },
+    "test": {
+      "rows": 133231,
+      "frauds": 1440,
+      "first_day": 144,
+      "last_day": 179
+    }
+  },
+  "source": "BankSim published synthetic dataset, Kaggle ealaxi/banksim1",
+  "expected_source_match": true
+}

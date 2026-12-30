@@ -1,0 +1,62 @@
+{
+  "selected_model": "logistic_balanced",
+  "selection_metric": "validation average precision",
+  "test_prevalence": 0.0013040566735981391,
+  "models": {
+    "logistic_balanced": {
+      "validation": {
+        "average_precision": 0.7726702702502978,
+        "roc_auc": 0.9709044520700565,
+        "precision": 0.9302325581395349,
+        "recall": 0.7017543859649122,
+        "f1": 0.8,
+        "tp": 40,
+        "fp": 3,
+        "tn": 56685,
+        "fn": 17,
+        "review_rate": 0.0007577760155079743
+      },
+      "threshold": 0.9999917078229095,
+      "test": {
+        "average_precision": 0.746619819237175,
+        "roc_auc": 0.9818505158179072,
+        "precision": 0.9423076923076923,
+        "recall": 0.6621621621621622,
+        "f1": 0.7777777777777778,
+        "tp": 49,
+        "fp": 3,
+        "tn": 56669,
+        "fn": 25,
+        "review_rate": 0.0009163641490149085
+      }
+    },
+    "hist_gradient_boosting": {
+      "validation": {
+        "average_precision": 0.7712857406168749,
+        "roc_auc": 0.9778100566474046,
+        "precision": 0.8936170212765957,
+        "recall": 0.7368421052631579,
+        "f1": 0.8076923076923077,
+        "tp": 42,
+        "fp": 5,
+        "tn": 56683,
+        "fn": 15,
+        "review_rate": 0.0008282668076482509
+      },
+      "threshold": 0.9659085209692602,
+      "test": {
+        "average_precision": 0.7476720387085093,
+        "roc_auc": 0.9868818387840127,
+        "precision": 0.8793103448275862,
+        "recall": 0.6891891891891891,
+        "f1": 0.7727272727272727,
+        "tp": 51,
+        "fp": 7,
+        "tn": 56665,
+        "fn": 23,
+        "review_rate": 0.0010220984739012441
+      }
+    }
+  },
+  "note": "Scores from class-weighted models are not calibrated probabilities."
+}

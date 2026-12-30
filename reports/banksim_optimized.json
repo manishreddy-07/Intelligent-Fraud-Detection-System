@@ -1,0 +1,473 @@
+{
+  "dataset": "banksim",
+  "trial_results": [
+    {
+      "config": {
+        "n_estimators": 180,
+        "num_leaves": 31,
+        "learning_rate": 0.08
+      },
+      "tune_average_precision": 0.9217830686462523
+    },
+    {
+      "config": {
+        "n_estimators": 240,
+        "num_leaves": 15,
+        "learning_rate": 0.05
+      },
+      "tune_average_precision": 0.9224303567289966
+    },
+    {
+      "config": {
+        "n_estimators": 240,
+        "num_leaves": 31,
+        "learning_rate": 0.05
+      },
+      "tune_average_precision": 0.9295093486064715
+    },
+    {
+      "config": {
+        "n_estimators": 160,
+        "num_leaves": 63,
+        "learning_rate": 0.06
+      },
+      "tune_average_precision": 0.9298246491907549
+    }
+  ],
+  "selected_config": {
+    "n_estimators": 160,
+    "num_leaves": 63,
+    "learning_rate": 0.06
+  },
+  "split_counts": {
+    "fit": {
+      "rows": 263715,
+      "frauds": 3520,
+      "first": 0.0,
+      "last": 87.0
+    },
+    "tune": {
+      "rows": 68877,
+      "frauds": 800,
+      "first": 88.0,
+      "last": 107.0
+    },
+    "calibration": {
+      "rows": 63740,
+      "frauds": 720,
+      "first": 108.0,
+      "last": 125.0
+    },
+    "policy": {
+      "rows": 65080,
+      "frauds": 720,
+      "first": 126.0,
+      "last": 143.0
+    },
+    "test": {
+      "rows": 133231,
+      "frauds": 1440,
+      "first": 144.0,
+      "last": 179.0
+    }
+  },
+  "calibrator": {
+    "method": "Platt logistic on clipped raw logit",
+    "coefficient": 0.7377694784588276,
+    "intercept": -2.0940988824584137
+  },
+  "calibration": {
+    "test_raw": {
+      "brier": 0.0040687653091347606,
+      "log_loss": 0.014540724277598383,
+      "mean_score": 0.015438351873990168,
+      "prevalence": 0.010808295366693938,
+      "average_precision": 0.9342665846622729
+    },
+    "test_calibrated": {
+      "brier": 0.0022420033223773746,
+      "log_loss": 0.008474739533545064,
+      "mean_score": 0.010661775793386591,
+      "prevalence": 0.010808295366693938,
+      "average_precision": 0.9342665846622729
+    },
+    "raw_reliability": [
+      {
+        "lower": 0,
+        "upper": 0.001,
+        "count": 125776,
+        "mean_score": 4.845333470983488e-05,
+        "observed_rate": 2.3851927235720645e-05
+      },
+      {
+        "lower": 0.001,
+        "upper": 0.005,
+        "count": 2557,
+        "mean_score": 0.0022266110322572597,
+        "observed_rate": 0.005084082909659757
+      },
+      {
+        "lower": 0.005,
+        "upper": 0.01,
+        "count": 594,
+        "mean_score": 0.00712879506028286,
+        "observed_rate": 0.020202020202020204
+      },
+      {
+        "lower": 0.01,
+        "upper": 0.05,
+        "count": 1173,
+        "mean_score": 0.02489071522103504,
+        "observed_rate": 0.013640238704177323
+      },
+      {
+        "lower": 0.05,
+        "upper": 0.1,
+        "count": 377,
+        "mean_score": 0.07004015022145266,
+        "observed_rate": 0.013262599469496022
+      },
+      {
+        "lower": 0.1,
+        "upper": 0.25,
+        "count": 477,
+        "mean_score": 0.15997700268631085,
+        "observed_rate": 0.041928721174004195
+      },
+      {
+        "lower": 0.25,
+        "upper": 0.5,
+        "count": 329,
+        "mean_score": 0.36178472250652066,
+        "observed_rate": 0.1094224924012158
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.75,
+        "count": 284,
+        "mean_score": 0.6230639709242211,
+        "observed_rate": 0.1795774647887324
+      },
+      {
+        "lower": 0.75,
+        "upper": 1,
+        "count": 1664,
+        "mean_score": 0.9693248352797923,
+        "observed_rate": 0.7716346153846154
+      }
+    ],
+    "calibrated_reliability": [
+      {
+        "lower": 0,
+        "upper": 0.001,
+        "count": 126588,
+        "mean_score": 7.800908781483608e-05,
+        "observed_rate": 4.7397857616835716e-05
+      },
+      {
+        "lower": 0.001,
+        "upper": 0.005,
+        "count": 2559,
+        "mean_score": 0.0021926340373106335,
+        "observed_rate": 0.008597108245408363
+      },
+      {
+        "lower": 0.005,
+        "upper": 0.01,
+        "count": 628,
+        "mean_score": 0.007221904345124492,
+        "observed_rate": 0.01751592356687898
+      },
+      {
+        "lower": 0.01,
+        "upper": 0.05,
+        "count": 1165,
+        "mean_score": 0.022818598667592525,
+        "observed_rate": 0.02575107296137339
+      },
+      {
+        "lower": 0.05,
+        "upper": 0.1,
+        "count": 297,
+        "mean_score": 0.07040976787064013,
+        "observed_rate": 0.10101010101010101
+      },
+      {
+        "lower": 0.1,
+        "upper": 0.25,
+        "count": 382,
+        "mean_score": 0.15943910868816646,
+        "observed_rate": 0.17015706806282724
+      },
+      {
+        "lower": 0.25,
+        "upper": 0.5,
+        "count": 263,
+        "mean_score": 0.370946581895722,
+        "observed_rate": 0.2965779467680608
+      },
+      {
+        "lower": 0.5,
+        "upper": 0.75,
+        "count": 218,
+        "mean_score": 0.6301315397730602,
+        "observed_rate": 0.518348623853211
+      },
+      {
+        "lower": 0.75,
+        "upper": 1,
+        "count": 1131,
+        "mean_score": 0.93468523002375,
+        "observed_rate": 0.9593280282935456
+      }
+    ]
+  },
+  "cost_assumptions": {
+    "false_positive": 5,
+    "false_negative": 100,
+    "unit": "illustrative units, not actual losses"
+  },
+  "policies": {
+    "default_0_5": {
+      "threshold": 0.5,
+      "validation": {
+        "average_precision": 0.9447369476041394,
+        "roc_auc": 0.9988381327256406,
+        "precision": 0.8904694167852063,
+        "recall": 0.8694444444444445,
+        "f1": 0.8798313422347154,
+        "tp": 626,
+        "fp": 77,
+        "tn": 64283,
+        "fn": 94,
+        "review_rate": 0.010802089735709895,
+        "illustrative_cost_units": 9785
+      },
+      "test": {
+        "average_precision": 0.9342665846622729,
+        "roc_auc": 0.9985770820634354,
+        "precision": 0.888065233506301,
+        "recall": 0.8319444444444445,
+        "f1": 0.8590892793115812,
+        "tp": 1198,
+        "fp": 151,
+        "tn": 131640,
+        "fn": 242,
+        "review_rate": 0.01012527114560425,
+        "illustrative_cost_units": 24955
+      }
+    },
+    "f1": {
+      "threshold": 0.5259028857119413,
+      "validation": {
+        "average_precision": 0.9447369476041394,
+        "roc_auc": 0.9988381327256406,
+        "precision": 0.9004329004329005,
+        "recall": 0.8666666666666667,
+        "f1": 0.8832271762208068,
+        "tp": 624,
+        "fp": 69,
+        "tn": 64291,
+        "fn": 96,
+        "review_rate": 0.010648432698217579,
+        "illustrative_cost_units": 9945
+      },
+      "test": {
+        "average_precision": 0.9342665846622729,
+        "roc_auc": 0.9985770820634354,
+        "precision": 0.8964474678760394,
+        "recall": 0.8236111111111111,
+        "f1": 0.8584871516467608,
+        "tp": 1186,
+        "fp": 137,
+        "tn": 131654,
+        "fn": 254,
+        "review_rate": 0.009930121368150056,
+        "illustrative_cost_units": 26085
+      }
+    },
+    "cost": {
+      "threshold": 0.05716969579086904,
+      "validation": {
+        "average_precision": 0.9447369476041394,
+        "roc_auc": 0.9988381327256406,
+        "precision": 0.6136162687886826,
+        "recall": 0.9638888888888889,
+        "f1": 0.7498649378714208,
+        "tp": 694,
+        "fp": 437,
+        "tn": 63923,
+        "fn": 26,
+        "review_rate": 0.01737861094038107,
+        "illustrative_cost_units": 4785
+      },
+      "test": {
+        "average_precision": 0.9342665846622729,
+        "roc_auc": 0.9985770820634354,
+        "precision": 0.6159387663214768,
+        "recall": 0.95,
+        "f1": 0.7473367932258945,
+        "tp": 1368,
+        "fp": 853,
+        "tn": 130938,
+        "fn": 72,
+        "review_rate": 0.016670294450991135,
+        "illustrative_cost_units": 11465
+      }
+    }
+  },
+  "shap": {
+    "method": "LightGBM native TreeSHAP; log-odds before calibration",
+    "sample_size": 1000,
+    "max_additivity_error": 5.950795411990839e-14,
+    "features": [
+      {
+        "feature": "num__merchant_count_7d",
+        "mean_abs_shap": 0.6672641489388359
+      },
+      {
+        "feature": "cat__category_es_transportation",
+        "mean_abs_shap": 0.27668691635849
+      },
+      {
+        "feature": "num__merchant_prior_count",
+        "mean_abs_shap": 0.17847540333362852
+      },
+      {
+        "feature": "num__amount",
+        "mean_abs_shap": 0.1674270067652992
+      },
+      {
+        "feature": "num__merchant_mean_30d",
+        "mean_abs_shap": 0.12572416046356064
+      },
+      {
+        "feature": "num__merchant_count_30d",
+        "mean_abs_shap": 0.12023808561627548
+      },
+      {
+        "feature": "num__customer_prior_count",
+        "mean_abs_shap": 0.08744858331182588
+      },
+      {
+        "feature": "num__customer_mean_30d",
+        "mean_abs_shap": 0.07393754763937155
+      },
+      {
+        "feature": "num__merchant_mean_7d",
+        "mean_abs_shap": 0.05971456312602726
+      },
+      {
+        "feature": "num__pair_prior_count",
+        "mean_abs_shap": 0.047766408469403096
+      },
+      {
+        "feature": "cat__category_es_health",
+        "mean_abs_shap": 0.047602179302398524
+      },
+      {
+        "feature": "cat__category_es_food",
+        "mean_abs_shap": 0.029919591743973576
+      },
+      {
+        "feature": "num__customer_count_7d",
+        "mean_abs_shap": 0.02117798927321693
+      },
+      {
+        "feature": "num__customer_count_30d",
+        "mean_abs_shap": 0.020014802052843027
+      },
+      {
+        "feature": "num__customer_mean_7d",
+        "mean_abs_shap": 0.018614158928131702
+      },
+      {
+        "feature": "num__customer_amount_relative",
+        "mean_abs_shap": 0.01725180266661639
+      },
+      {
+        "feature": "cat__category_es_fashion",
+        "mean_abs_shap": 0.011084981736620005
+      },
+      {
+        "feature": "cat__category_es_home",
+        "mean_abs_shap": 0.00848655704045063
+      },
+      {
+        "feature": "cat__category_es_wellnessandbeauty",
+        "mean_abs_shap": 0.007522071108504584
+      },
+      {
+        "feature": "cat__category_es_tech",
+        "mean_abs_shap": 0.0068132202153668685
+      },
+      {
+        "feature": "cat__category_es_leisure",
+        "mean_abs_shap": 0.003498735110521456
+      },
+      {
+        "feature": "cat__category_es_sportsandtoys",
+        "mean_abs_shap": 0.0030937145505348265
+      },
+      {
+        "feature": "cat__category_es_hyper",
+        "mean_abs_shap": 0.0025633221529246185
+      },
+      {
+        "feature": "cat__category_es_travel",
+        "mean_abs_shap": 0.0022138192424812644
+      },
+      {
+        "feature": "cat__category_es_hotelservices",
+        "mean_abs_shap": 0.0020131295837849407
+      },
+      {
+        "feature": "num__new_pair",
+        "mean_abs_shap": 0.0017127726302901998
+      },
+      {
+        "feature": "cat__category_es_barsandrestaurants",
+        "mean_abs_shap": 0.0013287855402781886
+      },
+      {
+        "feature": "cat__category_es_contents",
+        "mean_abs_shap": 0.0013254809761699099
+      },
+      {
+        "feature": "cat__category_es_otherservices",
+        "mean_abs_shap": 0.000613578251538488
+      }
+    ]
+  },
+  "note": "Retrospective test set; thresholds and calibration based only on earlier partitions; simulated costs not real financial losses.",
+  "amount_error_analysis": [
+    {
+      "cohort": "(-inf, 13.75]",
+      "rows": 33251,
+      "frauds": 38,
+      "false_positives": 55,
+      "false_negatives": 7
+    },
+    {
+      "cohort": "(13.75, 26.91]",
+      "rows": 33235,
+      "frauds": 31,
+      "false_positives": 69,
+      "false_negatives": 11
+    },
+    {
+      "cohort": "(26.91, 42.58]",
+      "rows": 33396,
+      "frauds": 47,
+      "false_positives": 66,
+      "false_negatives": 12
+    },
+    {
+      "cohort": "(42.58, inf]",
+      "rows": 33349,
+      "frauds": 1324,
+      "false_positives": 663,
+      "false_negatives": 42
+    }
+  ]
+}

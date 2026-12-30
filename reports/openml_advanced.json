@@ -1,0 +1,264 @@
+{
+  "dataset": "openml",
+  "selected_model": "logistic_baseline",
+  "selected_supervised": "logistic_baseline",
+  "selection_metric": "validation AP",
+  "hybrid_anomaly_weight": 0.1,
+  "hybrid_validation_trials": [
+    {
+      "weight": 0.1,
+      "validation": {
+        "average_precision": 0.502551047248444,
+        "roc_auc": 0.9636205069546573,
+        "precision": 0.6470588235294118,
+        "recall": 0.7719298245614035,
+        "f1": 0.704,
+        "tp": 44,
+        "fp": 24,
+        "tn": 56664,
+        "fn": 13,
+        "review_rate": 0.0011983434663847036
+      }
+    },
+    {
+      "weight": 0.25,
+      "validation": {
+        "average_precision": 0.4790964762820307,
+        "roc_auc": 0.9623807260176974,
+        "precision": 0.5714285714285714,
+        "recall": 0.7719298245614035,
+        "f1": 0.6567164179104478,
+        "tp": 44,
+        "fp": 33,
+        "tn": 56655,
+        "fn": 13,
+        "review_rate": 0.001356947748700326
+      }
+    },
+    {
+      "weight": 0.5,
+      "validation": {
+        "average_precision": 0.4023117367108913,
+        "roc_auc": 0.96229685666325,
+        "precision": 0.52,
+        "recall": 0.6842105263157895,
+        "f1": 0.5909090909090909,
+        "tp": 39,
+        "fp": 36,
+        "tn": 56652,
+        "fn": 18,
+        "review_rate": 0.0013217023526301878
+      }
+    }
+  ],
+  "models": {
+    "logistic_baseline": {
+      "validation": {
+        "average_precision": 0.7726702702502978,
+        "roc_auc": 0.9709044520700565,
+        "precision": 0.9302325581395349,
+        "recall": 0.7017543859649122,
+        "f1": 0.8,
+        "tp": 40,
+        "fp": 3,
+        "tn": 56685,
+        "fn": 17,
+        "review_rate": 0.0007577760155079743
+      },
+      "threshold": 0.9999917078229095,
+      "test": {
+        "average_precision": 0.746619819237175,
+        "roc_auc": 0.9818505158179072,
+        "precision": 0.9423076923076923,
+        "recall": 0.6621621621621622,
+        "f1": 0.7777777777777778,
+        "tp": 49,
+        "fp": 3,
+        "tn": 56669,
+        "fn": 25,
+        "review_rate": 0.0009163641490149085
+      }
+    },
+    "hist_gradient_baseline": {
+      "validation": {
+        "average_precision": 0.7712857406168749,
+        "roc_auc": 0.9778100566474046,
+        "precision": 0.8936170212765957,
+        "recall": 0.7368421052631579,
+        "f1": 0.8076923076923077,
+        "tp": 42,
+        "fp": 5,
+        "tn": 56683,
+        "fn": 15,
+        "review_rate": 0.0008282668076482509
+      },
+      "threshold": 0.9659085209692602,
+      "test": {
+        "average_precision": 0.7476720387085093,
+        "roc_auc": 0.9868818387840127,
+        "precision": 0.8793103448275862,
+        "recall": 0.6891891891891891,
+        "f1": 0.7727272727272727,
+        "tp": 51,
+        "fp": 7,
+        "tn": 56665,
+        "fn": 23,
+        "review_rate": 0.0010220984739012441
+      }
+    },
+    "xgboost": {
+      "validation": {
+        "average_precision": 0.7617423307216672,
+        "roc_auc": 0.9727631950324583,
+        "precision": 0.9318181818181818,
+        "recall": 0.7192982456140351,
+        "f1": 0.8118811881188119,
+        "tp": 41,
+        "fp": 3,
+        "tn": 56685,
+        "fn": 16,
+        "review_rate": 0.0007753987135430434
+      },
+      "threshold": 0.9817172288894653,
+      "fit_seconds": 2.73651622400007,
+      "test": {
+        "average_precision": 0.7917934661316971,
+        "roc_auc": 0.9759064011781403,
+        "precision": 0.8833333333333333,
+        "recall": 0.7162162162162162,
+        "f1": 0.7910447761194029,
+        "tp": 53,
+        "fp": 7,
+        "tn": 56665,
+        "fn": 21,
+        "review_rate": 0.001057343248863356
+      }
+    },
+    "lightgbm": {
+      "validation": {
+        "average_precision": 0.6293718249471044,
+        "roc_auc": 0.9744105624631717,
+        "precision": 0.8775510204081632,
+        "recall": 0.7543859649122807,
+        "f1": 0.8113207547169812,
+        "tp": 43,
+        "fp": 6,
+        "tn": 56682,
+        "fn": 14,
+        "review_rate": 0.0008635122037183893
+      },
+      "threshold": 0.9801905375122646,
+      "fit_seconds": 4.556564789000049,
+      "test": {
+        "average_precision": 0.7601586235448279,
+        "roc_auc": 0.9712148713507409,
+        "precision": 0.9298245614035088,
+        "recall": 0.7162162162162162,
+        "f1": 0.8091603053435115,
+        "tp": 53,
+        "fp": 4,
+        "tn": 56668,
+        "fn": 21,
+        "review_rate": 0.0010044760864201883
+      }
+    },
+    "random_forest": {
+      "validation": {
+        "average_precision": 0.7686006736313797,
+        "roc_auc": 0.951224090249615,
+        "precision": 0.9148936170212766,
+        "recall": 0.7543859649122807,
+        "f1": 0.8269230769230769,
+        "tp": 43,
+        "fp": 4,
+        "tn": 56684,
+        "fn": 14,
+        "review_rate": 0.0008282668076482509
+      },
+      "threshold": 0.31623235863772126,
+      "fit_seconds": 12.976345973000207,
+      "test": {
+        "average_precision": 0.8057849909878634,
+        "roc_auc": 0.9476776986967204,
+        "precision": 0.8484848484848485,
+        "recall": 0.7567567567567568,
+        "f1": 0.8,
+        "tp": 56,
+        "fp": 10,
+        "tn": 56662,
+        "fn": 18,
+        "review_rate": 0.0011630775737496916
+      }
+    },
+    "isolation_forest": {
+      "validation": {
+        "average_precision": 0.021865908328273155,
+        "roc_auc": 0.9381725022406425,
+        "precision": 0.03296703296703297,
+        "recall": 0.3157894736842105,
+        "f1": 0.05970149253731343,
+        "tp": 18,
+        "fp": 528,
+        "tn": 56160,
+        "fn": 39,
+        "review_rate": 0.009621993127147767
+      },
+      "threshold": 0.9920833333333333,
+      "test": {
+        "average_precision": 0.03638830396812398,
+        "roc_auc": 0.949228228440185,
+        "precision": 0.04825737265415549,
+        "recall": 0.24324324324324326,
+        "f1": 0.08053691275167785,
+        "tp": 18,
+        "fp": 355,
+        "tn": 56317,
+        "fn": 56,
+        "review_rate": 0.006573150530433863
+      }
+    },
+    "hybrid": {
+      "validation": {
+        "average_precision": 0.502551047248444,
+        "roc_auc": 0.9636205069546573,
+        "precision": 0.6470588235294118,
+        "recall": 0.7719298245614035,
+        "f1": 0.704,
+        "tp": 44,
+        "fp": 24,
+        "tn": 56664,
+        "fn": 13,
+        "review_rate": 0.0011983434663847036
+      },
+      "threshold": 0.9966192037072852,
+      "test": {
+        "average_precision": 0.5669475455140305,
+        "roc_auc": 0.9824394905916645,
+        "precision": 0.6363636363636364,
+        "recall": 0.6621621621621622,
+        "f1": 0.6490066225165563,
+        "tp": 49,
+        "fp": 28,
+        "tn": 56644,
+        "fn": 25,
+        "review_rate": 0.0013569238360413068
+      }
+    }
+  },
+  "splits": {
+    "train": {
+      "rows": 170235,
+      "frauds": 342
+    },
+    "validation": {
+      "rows": 56745,
+      "frauds": 57
+    },
+    "test": {
+      "rows": 56746,
+      "frauds": 74
+    }
+  },
+  "test_prevalence": 0.0013040566735981391,
+  "note": "Test is retrospective, previously inspected. Scores are not calibrated probabilities; anomaly model fit is label-free but thresholds chosen on labeled validation."
+}

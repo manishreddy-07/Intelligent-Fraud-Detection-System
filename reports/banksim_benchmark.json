@@ -1,0 +1,83 @@
+{
+  "selected_model": "behavioral_history",
+  "selection_metric": "validation average precision",
+  "test_prevalence": 0.010808295366693938,
+  "models": {
+    "amount_category": {
+      "features": [
+        "amount",
+        "category"
+      ],
+      "validation": {
+        "average_precision": 0.7998044736877021,
+        "roc_auc": 0.9928853817754402,
+        "precision": 0.8277027027027027,
+        "recall": 0.6805555555555556,
+        "f1": 0.7469512195121951,
+        "tp": 980,
+        "fp": 204,
+        "tn": 127176,
+        "fn": 460,
+        "review_rate": 0.009191119391398852
+      },
+      "threshold": 0.9717187165154227,
+      "test": {
+        "average_precision": 0.7945993960974854,
+        "roc_auc": 0.9925003203725764,
+        "precision": 0.8469026548672567,
+        "recall": 0.6645833333333333,
+        "f1": 0.7447470817120623,
+        "tp": 957,
+        "fp": 173,
+        "tn": 131618,
+        "fn": 483,
+        "review_rate": 0.008481509558586215
+      }
+    },
+    "behavioral_history": {
+      "features": [
+        "amount",
+        "customer_count_7d",
+        "customer_mean_7d",
+        "customer_count_30d",
+        "customer_mean_30d",
+        "customer_prior_count",
+        "merchant_count_7d",
+        "merchant_mean_7d",
+        "merchant_count_30d",
+        "merchant_mean_30d",
+        "merchant_prior_count",
+        "pair_prior_count",
+        "customer_amount_relative",
+        "new_pair",
+        "category"
+      ],
+      "validation": {
+        "average_precision": 0.9155761927415969,
+        "roc_auc": 0.9982576766150277,
+        "precision": 0.8719285182427401,
+        "recall": 0.8131944444444444,
+        "f1": 0.8415379087315846,
+        "tp": 1171,
+        "fp": 172,
+        "tn": 127208,
+        "fn": 269,
+        "review_rate": 0.010425399782642448
+      },
+      "threshold": 0.9766842231568776,
+      "test": {
+        "average_precision": 0.9187595209464983,
+        "roc_auc": 0.998289763716794,
+        "precision": 0.8959938366718028,
+        "recall": 0.8076388888888889,
+        "f1": 0.8495252008765523,
+        "tp": 1163,
+        "fp": 135,
+        "tn": 131656,
+        "fn": 277,
+        "review_rate": 0.009742477351367174
+      }
+    }
+  },
+  "note": "Synthetic benchmark only; class-weighted scores are not calibrated probabilities."
+}

@@ -1,0 +1,39 @@
+{
+  "database_version": "PostgreSQL 16.2 on x86_64-pc-linux-gnu, compiled by gcc (GCC) 10.2.1 20210130 (Red Hat 10.2.1-11), 64-bit",
+  "migration": {
+    "openml": {
+      "transactions": 283726,
+      "frauds": 473,
+      "replay_rows": 56746,
+      "replay_cost_confusion": {
+        "tp": 50,
+        "fp": 8,
+        "fn": 24,
+        "tn": 56664
+      }
+    },
+    "banksim": {
+      "transactions": 594643,
+      "frauds": 7200,
+      "replay_rows": 133231,
+      "replay_cost_confusion": {
+        "tp": 1368,
+        "fp": 853,
+        "fn": 72,
+        "tn": 130938
+      }
+    }
+  },
+  "routes": 9,
+  "integration": "all tests passed",
+  "http_smoke_checks": {
+    "/health": 200,
+    "/api/summary": 200,
+    "/api/trends/openml": 200,
+    "/api/metrics/banksim": 200,
+    "/api/replay/banksim?limit=1": 200,
+    "/docs": 200
+  },
+  "http_replay_score_matches": true,
+  "tests_passed": 27
+}
